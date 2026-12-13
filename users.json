@@ -1,0 +1,17 @@
+[
+  {
+    "_id": 1,
+    "name": "Neal Terrell",
+    "reservationIds": [
+      1,
+      2
+    ]
+  },
+  {
+    "_id": 2,
+    "name": "Paul Mildred",
+    "reservationIds": [
+      3
+    ]
+  }
+]

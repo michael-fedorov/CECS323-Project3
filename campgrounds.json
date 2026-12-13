@@ -1,0 +1,21 @@
+[
+  {
+    "_id": 1,
+    "name": "Hanna Flat Campground",
+    "campsites": [
+      { "_id": 1, "siteNumber": "A-1" },
+      { "_id": 2, "siteNumber": "A-2" },
+      { "_id": 3, "siteNumber": "B-10" },
+      { "_id": 4, "siteNumber": "B-11" }
+    ]
+  },
+  {
+    "_id": 2,
+    "name": "Cottonwood Campground",
+    "campsites": [
+      { "_id": 5, "siteNumber": "Site 1" },
+      { "_id": 6, "siteNumber": "Site 2" },
+      { "_id": 7, "siteNumber": "Site 9" }
+    ]
+  }
+]

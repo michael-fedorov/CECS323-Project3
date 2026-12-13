@@ -1,0 +1,40 @@
+[
+  {
+    "_id": 1,
+    "startDate": "2026-06-01",
+    "endDate": "2026-06-08",
+    "status": "Confirmed",
+    "campsiteId": 1,
+    "siteNumber": "A-1",
+    "campgroundName": "Hanna Flat Campground",
+    "checkInRecord": {
+      "actualCheckIn": "2026-06-01T15:10:00",
+      "actualCheckOut": "2026-06-08T09:30:00",
+      "numberOfVehicles": 3
+    }
+  },
+  {
+    "_id": 2,
+    "startDate": "2026-06-11",
+    "endDate": "2026-06-28",
+    "status": "Cancelled",
+    "campsiteId": null,
+    "siteNumber": null,
+    "campgroundName": null,
+    "checkInRecord": null
+  },
+  {
+    "_id": 3,
+    "startDate": "2026-07-07",
+    "endDate": "2026-07-17",
+    "status": "Confirmed",
+    "campsiteId": 1,
+    "siteNumber": "A-1",
+    "campgroundName": "Hanna Flat Campground",
+    "checkInRecord": {
+      "actualCheckIn": "2026-07-07T18:00:00",
+      "actualCheckOut": "2026-07-15T16:30:00",
+      "numberOfVehicles": 1
+    }
+  }
+]
