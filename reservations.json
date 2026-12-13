@@ -3,6 +3,8 @@
     "_id": 1,
     "startDate": "2026-06-01",
     "endDate": "2026-06-08",
+    "partySize": null,
+    "madeAt": null,
     "status": "Confirmed",
     "campsiteId": 1,
     "siteNumber": "A-1",
@@ -10,13 +12,16 @@
     "checkInRecord": {
       "actualCheckIn": "2026-06-01T15:10:00",
       "actualCheckOut": "2026-06-08T09:30:00",
-      "numberOfVehicles": 3
+      "numberOfVehicles": 3,
+      "staffNotes": null
     }
   },
   {
     "_id": 2,
     "startDate": "2026-06-11",
     "endDate": "2026-06-28",
+    "partySize": null,
+    "madeAt": null,
     "status": "Cancelled",
     "campsiteId": null,
     "siteNumber": null,
@@ -27,6 +32,8 @@
     "_id": 3,
     "startDate": "2026-07-07",
     "endDate": "2026-07-17",
+    "partySize": null,
+    "madeAt": null,
     "status": "Confirmed",
     "campsiteId": 1,
     "siteNumber": "A-1",
@@ -34,7 +41,8 @@
     "checkInRecord": {
       "actualCheckIn": "2026-07-07T18:00:00",
       "actualCheckOut": "2026-07-15T16:30:00",
-      "numberOfVehicles": 1
+      "numberOfVehicles": 1,
+      "staffNotes": null
     }
   }
 ]

@@ -1,17 +1,23 @@
 [
   {
     "_id": 1,
-    "name": "Neal Terrell",
+    "legalName": "Neal Terrell",
     "reservationIds": [
       1,
       2
-    ]
+    ],
+    "emailAddress": null,
+    "phoneNumber": null,
+    "createdAt": null
   },
   {
     "_id": 2,
-    "name": "Paul Mildred",
+    "legalName": "Paul Mildred",
     "reservationIds": [
       3
-    ]
+    ],
+    "emailAddress": null,
+    "phoneNumber": null,
+    "createdAt": null
   }
 ]

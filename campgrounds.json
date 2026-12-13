@@ -2,20 +2,31 @@
   {
     "_id": 1,
     "name": "Hanna Flat Campground",
+    "streetAddress": null,
+    "city": null,
+    "state": null,
+    "zipCode": null,
+    "checkInTime": null,
+    "checkOutTime": null,
     "campsites": [
-      { "_id": 1, "siteNumber": "A-1" },
-      { "_id": 2, "siteNumber": "A-2" },
-      { "_id": 3, "siteNumber": "B-10" },
-      { "_id": 4, "siteNumber": "B-11" }
+      { "_id": 1, "siteNumber": "A-1", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
+      { "_id": 2, "siteNumber": "A-2", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
+      { "_id": 3, "siteNumber": "B-10", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
+      { "_id": 4, "siteNumber": "B-11", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null }
     ]
   },
   {
     "_id": 2,
     "name": "Cottonwood Campground",
+    "city": null,
+    "state": null,
+    "zipCode": null,
+    "checkInTime": null,
+    "checkOutTime": null,
     "campsites": [
-      { "_id": 5, "siteNumber": "Site 1" },
-      { "_id": 6, "siteNumber": "Site 2" },
-      { "_id": 7, "siteNumber": "Site 9" }
+      { "_id": 5, "siteNumber": "Site 1", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
+      { "_id": 6, "siteNumber": "Site 2", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
+      { "_id": 7, "siteNumber": "Site 9", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null }
     ]
   }
 ]
