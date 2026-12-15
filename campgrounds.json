@@ -9,24 +9,94 @@
     "checkInTime": null,
     "checkOutTime": null,
     "campsites": [
-      { "_id": 1, "siteNumber": "A-1", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
-      { "_id": 2, "siteNumber": "A-2", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
-      { "_id": 3, "siteNumber": "B-10", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
-      { "_id": 4, "siteNumber": "B-11", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null }
+      {
+        "_id": 1,
+        "siteNumber": "A-1",
+        "description": null,
+        "reservationCost": null,
+        "maximumOccupancy": null,
+        "isActive": null,
+        "reservations": [
+          {
+            "reservationId": 1,
+            "startDate": "2026-06-01",
+            "endDate": "2026-06-08",
+            "status": "Confirmed"
+          },
+          {
+            "reservationId": 3,
+            "startDate": "2026-07-07",
+            "endDate": "2026-07-17",
+            "status": "Confirmed"
+          }
+        ]
+      },
+      {
+        "_id": 2,
+        "siteNumber": "A-2",
+        "description": null,
+        "reservationCost": null,
+        "maximumOccupancy": null,
+        "isActive": null,
+        "reservations": []
+      },
+      {
+        "_id": 3,
+        "siteNumber": "B-10",
+        "description": null,
+        "reservationCost": null,
+        "maximumOccupancy": null,
+        "isActive": null,
+        "reservations": []
+      },
+      {
+        "_id": 4,
+        "siteNumber": "B-11",
+        "description": null,
+        "reservationCost": null,
+        "maximumOccupancy": null,
+        "isActive": null,
+        "reservations": []
+      }
     ]
   },
   {
     "_id": 2,
     "name": "Cottonwood Campground",
+    "streetAddress": null,
     "city": null,
     "state": null,
     "zipCode": null,
     "checkInTime": null,
     "checkOutTime": null,
     "campsites": [
-      { "_id": 5, "siteNumber": "Site 1", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
-      { "_id": 6, "siteNumber": "Site 2", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null },
-      { "_id": 7, "siteNumber": "Site 9", "description": null, "reservationCost": null, "maximumOccupancy": null, "isActive": null }
+      {
+        "_id": 5,
+        "siteNumber": "Site 1",
+        "description": null,
+        "reservationCost": null,
+        "maximumOccupancy": null,
+        "isActive": null,
+        "reservations": []
+      },
+      {
+        "_id": 6,
+        "siteNumber": "Site 2",
+        "description": null,
+        "reservationCost": null,
+        "maximumOccupancy": null,
+        "isActive": null,
+        "reservations": []
+      },
+      {
+        "_id": 7,
+        "siteNumber": "Site 9",
+        "description": null,
+        "reservationCost": null,
+        "maximumOccupancy": null,
+        "isActive": null,
+        "reservations": []
+      }
     ]
   }
 ]
