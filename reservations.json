@@ -6,6 +6,8 @@
     "partySize": null,
     "madeAt": null,
     "status": "Confirmed",
+    "campgroundId": 1,
+    "campsiteId": 1,
     "siteNumber": "A-1",
     "campgroundName": "Hanna Flat Campground",
     "checkInRecord": {
@@ -22,6 +24,8 @@
     "partySize": null,
     "madeAt": null,
     "status": "Cancelled",
+    "campgroundId": 1,
+    "campsiteId": null,
     "siteNumber": null,
     "campgroundName": null,
     "checkInRecord": null
@@ -33,6 +37,8 @@
     "partySize": null,
     "madeAt": null,
     "status": "Confirmed",
+    "campgroundId": 1,
+    "campsiteId": 1,
     "siteNumber": "A-1",
     "campgroundName": "Hanna Flat Campground",
     "checkInRecord": {
